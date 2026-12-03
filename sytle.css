@@ -1,0 +1,92 @@
+body{
+    margin: 0;
+    font-family: arial, sans-serif;
+    background-color:bisque;
+    color:#333 ;
+}
+header{
+    background-color: darkgreen;
+    color: white;
+    text-align: center;
+    padding: 30px;
+}
+nav a {
+    color: rgb(14, 13, 13);
+    text-decoration: none;
+    margin: 15px;
+    font-weight: bold;
+}
+main{
+    text-align: center;
+    padding: 60px 20px;
+}
+button{
+    background-color: rgb(51, 110, 51);
+    color: white;
+    padding: 12px 25px;
+    border: none;
+    cursor: pointer;
+    border-radius: 5px;
+}
+footer{
+    background-color: darkgreen;
+    color: white;
+    text-align: center;
+    padding: 15px;
+}  
+
+ul {
+    list-style-type: none;
+    padding: 0;
+}
+li{
+    background-color: rgb(202, 148, 76);
+    margin: 10px auto;
+    padding: 12px;
+    max-width: 300px;
+    border-radius: 5px;
+}
+input, textarea{
+    width: 80%;
+    max-width: 400px;
+    padding: 12px;
+    border: 1px solid gray;
+    border-radius: 5px;
+}
+@media screen and (max-width:600px){
+    header{
+        padding: 20px 10px;
+    }
+    header h1{
+        font-size: 24px;
+    }
+    nav a{
+        display: inline-block;
+        margin: 8px;
+    }
+    main{
+        padding: 30px 10px;
+    }
+    input, textarea{
+        width: 90%;
+    }
+}
+.food-container{
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 20px;
+}
+.food-item{
+    background-color: wheat;
+    width: 220px;
+    padding: 12px;
+    border-radius: 8px;
+    box-shadow: 0 2px 6px black;
+}
+.food-item img{
+    width: 100%;
+    height: 160px;
+    object-fit: cover;
+    border-radius: 6px;
+}

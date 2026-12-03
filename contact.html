@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact Us- Superset Restaurant</title>
+    <link rel="stylesheet" href="sytle.css">
+</head>
+<body>
+    <header>
+     <h1>SUPERSET RESTAURANT</h1>
+     <P>Enjoy the Taste of Uganda</P>
+     <hr color="black">
+    </header>   
+    <nav>
+     <a href="index.html">Home</a>
+     <a href="about.html">About Us</a>
+     <a href="menu.html">Menu</a>
+     <a href="contact.html">contact</a>
+    </nav>  
+    <main>
+        <h2>Contact Us</h2>
+        <p>We would love to hear from you !</p>
+        
+    <form action="https://api.web3forms.com/submit" method="POST"  >
+         <input type="hidden" name="access_key" value="25a978bc-9178-491e-8e6c-e6c1d40a1325">    
+        <label for="name">Your Name:</label><br>
+            <input type="text" id="name" placeholder="Enter your name" required>
+            <br>
+            <label for="email">Your Email:</label><br>
+            <input type="text" id="email" placeholder="Enter your email" required>
+            <br>
+            <label for="message">Your Message:</label><br>
+            <textarea id="message" name="message" placeholder="Write your message" required></textarea>
+            <br>
+            <p id="response"></p>
+            <button type="submit">Send message</button>
+        </form>
+        
+    </main>
+    <footer>
+        <p>Copyright 2026 Superset Restaurant</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
